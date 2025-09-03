@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado\ECS">
+      <UniqueIdentifier>{4a361178-797c-4b2c-ba1c-a9819810afdf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Messages">
+      <UniqueIdentifier>{897a49f3-d8d7-45f1-af1a-2ddf07e123dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Audios">
+      <UniqueIdentifier>{dbedbb9c-2727-4133-b663-a9936665abe0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Tasks">
+      <UniqueIdentifier>{b4d551d5-a238-45e0-a878-dcfed88a73ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Events">
+      <UniqueIdentifier>{ca6454ac-9b31-49b0-9693-03888c30d41e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\ECS\Collider">
+      <UniqueIdentifier>{43e07068-3afd-409f-997f-88ba32ff100c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Scripts">
+      <UniqueIdentifier>{3f9e2367-6874-412f-b7e6-5f2f94831b9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\ECS\Audio">
+      <UniqueIdentifier>{498210a2-6f43-4b56-b34f-178787362074}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\ECS">
+      <UniqueIdentifier>{77250723-329b-42e0-b1d5-b4a5d4ebe55d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\ECS\Collider">
+      <UniqueIdentifier>{46846aba-ed7a-445f-9cf7-b33eb7007019}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Events">
+      <UniqueIdentifier>{80618743-c5d3-43c3-b72c-89eea5fdceac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Task">
+      <UniqueIdentifier>{5696b35b-d3fd-4a5a-8540-0b4b81f182d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Particles">
+      <UniqueIdentifier>{3e24f9e9-7460-41b4-8787-41172ccdc94b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Particles">
+      <UniqueIdentifier>{08e83917-e939-409d-b8b9-d18d96992cce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\ECS\Box2D">
+      <UniqueIdentifier>{88b991d6-6442-41f0-bf3a-a6a3f66cced8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\ECS\Box2D">
+      <UniqueIdentifier>{6ea0a8f5-bad6-4cb1-b96f-eb4bfc59a648}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\ECS\Box2D\Shape">
+      <UniqueIdentifier>{4fc1bf2a-db15-4759-9631-c89c1c465c58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\ECS\Bulet3D">
+      <UniqueIdentifier>{26e89ffb-c658-43b1-8ea7-6735cce34372}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\ECS\Bulet3D\Shape">
+      <UniqueIdentifier>{784a4b2e-e69e-440a-8943-2e04d09497e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\ECS\Bullet3D">
+      <UniqueIdentifier>{38452b55-1f36-4825-82e3-62c4f40b9096}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\ECS\Bullet3D\Shape">
+      <UniqueIdentifier>{403519f1-b47b-481e-b904-71fd7010a7a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\ECS\Audio">
+      <UniqueIdentifier>{983ea5a8-9209-4101-b25f-1048d4310067}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\code\headers\Entity.hpp">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Kernel.hpp">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\macros.hpp">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\maths.hpp">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Scene.hpp">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Timer.hpp">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\types.hpp">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Window.hpp">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Audio.hpp">
+      <Filter>Archivos de encabezado\Audios</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Audio_Manager.hpp">
+      <Filter>Archivos de encabezado\Audios</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Message_Dispatcher.hpp">
+      <Filter>Archivos de encabezado\Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Message_Listener.hpp">
+      <Filter>Archivos de encabezado\Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Message.hpp">
+      <Filter>Archivos de encabezado\Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Input_Task.hpp">
+      <Filter>Archivos de encabezado\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Camera_Component.hpp">
+      <Filter>Archivos de encabezado\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Light_Component.hpp">
+      <Filter>Archivos de encabezado\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Model_Component.hpp">
+      <Filter>Archivos de encabezado\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Event_Receiver.hpp">
+      <Filter>Archivos de encabezado\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Event.hpp">
+      <Filter>Archivos de encabezado\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Mouse.hpp">
+      <Filter>Archivos de encabezado\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Keyboard.hpp">
+      <Filter>Archivos de encabezado\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Circle_2D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Body_2D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Box_2D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Chain_2D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Collider_Task.hpp">
+      <Filter>Archivos de encabezado\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Collider.hpp">
+      <Filter>Archivos de encabezado\ECS\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Contact_Listener_2D.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Revolute_Joint_2D_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Rigid_Body_2D_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Task.hpp">
+      <Filter>Archivos de encabezado\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Task_Wrapper.hpp">
+      <Filter>Archivos de encabezado\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Physics_2D_Task.hpp">
+      <Filter>Archivos de encabezado\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Polygon_2D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Render_Task.hpp">
+      <Filter>Archivos de encabezado\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Edge_2D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Cube_Collider.hpp">
+      <Filter>Archivos de encabezado\ECS\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Component.hpp">
+      <Filter>Archivos de encabezado\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Controller.hpp">
+      <Filter>Archivos de encabezado\Scripts</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Control_Component.hpp">
+      <Filter>Archivos de encabezado\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Music_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Sound_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Control_Task.hpp">
+      <Filter>Archivos de encabezado\Scripts</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Body_2D.hpp">
+      <Filter>Archivos de encabezado\ECS\Box2D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Emitter.hpp">
+      <Filter>Archivos de encabezado\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Node.hpp">
+      <Filter>Archivos de encabezado\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Particle.hpp">
+      <Filter>Archivos de encabezado\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Particle_Pool.hpp">
+      <Filter>Archivos de encabezado\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Particle_Properties.hpp">
+      <Filter>Archivos de encabezado\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Particle_Task.hpp">
+      <Filter>Archivos de encabezado\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Physics_3D_Task.hpp">
+      <Filter>Archivos de encabezado\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Rigid_Body_3D_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Sphere_3D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Box_3D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Body_3D_Shape.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Transform_Component.hpp">
+      <Filter>Archivos de encabezado\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Vehicle_3D_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Hinge_Constraint_3D_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Generic_Constraint_3D_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Slider_Constraint_3D_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Trigger_3D_Component.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Contact_Listener_3D.hpp">
+      <Filter>Archivos de encabezado\ECS\Bullet3D</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\code\sources\Camera_Component.cpp">
+      <Filter>Archivos de origen\ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Model_Component.cpp">
+      <Filter>Archivos de origen\ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Transform_Component.cpp">
+      <Filter>Archivos de origen\ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Collider.cpp">
+      <Filter>Archivos de origen\ECS\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Cube_Collider.cpp">
+      <Filter>Archivos de origen\ECS\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Sound_Component.cpp">
+      <Filter>Archivos de origen\ECS\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Music_Component.cpp">
+      <Filter>Archivos de origen\ECS\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Revolute_Joint_2D_Component.cpp">
+      <Filter>Archivos de origen\ECS\Box2D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Rigid_Body_2D_Component.cpp">
+      <Filter>Archivos de origen\ECS\Box2D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Collider_Task.cpp">
+      <Filter>Archivos de origen\Task</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Physics_2D_Task.cpp">
+      <Filter>Archivos de origen\Task</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Render_Task.cpp">
+      <Filter>Archivos de origen\Task</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Input_Task.cpp">
+      <Filter>Archivos de origen\Task</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Event_Receiver.cpp">
+      <Filter>Archivos de origen\Events</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Body_2D.cpp">
+      <Filter>Archivos de origen\ECS\Box2D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Kernel.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Scene.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Window.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\winmain.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Contact_Listener_2D.cpp">
+      <Filter>Archivos de origen\ECS\Box2D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Emitter.cpp">
+      <Filter>Archivos de origen\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Particle_Task.cpp">
+      <Filter>Archivos de origen\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Physics_3D_Task.cpp">
+      <Filter>Archivos de origen\Task</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Rigid_Body_3D_Component.cpp">
+      <Filter>Archivos de origen\ECS\Bulet3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Hinge_Constraint_3D_Component.cpp">
+      <Filter>Archivos de origen\ECS\Bulet3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Vehicle_3D_Component.cpp">
+      <Filter>Archivos de origen\ECS\Bulet3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Generic_Constraint_3D_Component.cpp">
+      <Filter>Archivos de origen\ECS\Bulet3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Slider_Constraint_3D_Component.cpp">
+      <Filter>Archivos de origen\ECS\Bulet3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Trigger_3D_Component.cpp">
+      <Filter>Archivos de origen\ECS\Bulet3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Contact_Listener_3D.cpp">
+      <Filter>Archivos de origen\ECS\Bulet3D</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

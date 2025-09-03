@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{d3b3db25-fdfa-43a8-9835-4e690d46489f}</ProjectGuid>
+    <RootNamespace>Engine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>..\..\libraries\bullet-3.17\src;..\..\libraries\box2d-2.4.1\include;..\..\libraries\opengl-toolkit\headers;..\..\libraries\sdl2-mixer\include;..\..\libraries\sdl2-2\include\SDL2;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>LinearMath_Debug.lib;Bullet3Common_Debug.lib;BulletCollision_Debug.lib;BulletDynamics_Debug.lib;box2d-debug.lib;SDL2d.lib;SDL2-mixer-d.lib;opengl-toolkit-debug.lib;opengl32.lib;winmm.lib;imm32.lib;version.lib;setupapi.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Lib>
+    <Lib>
+      <AdditionalLibraryDirectories>..\..\libraries\bullet-3.17\lib\windows-vs2019\x64;..\..\libraries\box2d-2.4.1\lib\windows\x64;..\..\libraries\opengl-toolkit\lib\x64;..\..\libraries\sdl2-mixer\lib\static\x64;..\..\libraries\sdl2-2\lib\x64\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>..\..\libraries\bullet-3.17\src;..\..\libraries\box2d-2.4.1\include;..\..\libraries\opengl-toolkit\headers;..\..\libraries\sdl2-mixer\include;..\..\libraries\sdl2-2\include\SDL2;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>LinearMath.lib;Bullet3Common.lib;BulletCollision.lib;BulletDynamics.lib;box2d-release.lib;SDL2.lib;SDL2-mixer.lib;opengl-toolkit-release.lib;opengl32.lib;winmm.lib;imm32.lib;version.lib;setupapi.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Lib>
+    <Lib>
+      <AdditionalLibraryDirectories>..\..\libraries\bullet-3.17\lib\windows-vs2019\x64;..\..\libraries\box2d-2.4.1\lib\windows\x64;..\..\libraries\opengl-toolkit\lib\x64;..\..\libraries\sdl2-mixer\lib\static\x64;..\..\libraries\sdl2-2\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\code\headers\Audio.hpp" />
+    <ClInclude Include="..\..\code\headers\Audio_Manager.hpp" />
+    <ClInclude Include="..\..\code\headers\Body_2D.hpp" />
+    <ClInclude Include="..\..\code\headers\Body_2D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Body_3D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Box_2D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Box_3D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Camera_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Chain_2D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Circle_2D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Contact_Listener_3D.hpp" />
+    <ClInclude Include="..\..\code\headers\Generic_Constraint_3D_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Hinge_Constraint_3D_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Slider_Constraint_3D_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Sphere_3D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Collider.hpp" />
+    <ClInclude Include="..\..\code\headers\Collider_Task.hpp" />
+    <ClInclude Include="..\..\code\headers\Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Contact_Listener_2D.hpp" />
+    <ClInclude Include="..\..\code\headers\Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Control_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Control_Task.hpp" />
+    <ClInclude Include="..\..\code\headers\Cube_Collider.hpp" />
+    <ClInclude Include="..\..\code\headers\Edge_2D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Emitter.hpp" />
+    <ClInclude Include="..\..\code\headers\Entity.hpp" />
+    <ClInclude Include="..\..\code\headers\Event.hpp" />
+    <ClInclude Include="..\..\code\headers\Event_Receiver.hpp" />
+    <ClInclude Include="..\..\code\headers\Input_Task.hpp" />
+    <ClInclude Include="..\..\code\headers\Kernel.hpp" />
+    <ClInclude Include="..\..\code\headers\Keyboard.hpp" />
+    <ClInclude Include="..\..\code\headers\Light_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\macros.hpp" />
+    <ClInclude Include="..\..\code\headers\maths.hpp" />
+    <ClInclude Include="..\..\code\headers\Message.hpp" />
+    <ClInclude Include="..\..\code\headers\Message_Dispatcher.hpp" />
+    <ClInclude Include="..\..\code\headers\Message_Listener.hpp" />
+    <ClInclude Include="..\..\code\headers\Model_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Mouse.hpp" />
+    <ClInclude Include="..\..\code\headers\Music_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Node.hpp" />
+    <ClInclude Include="..\..\code\headers\Particle.hpp" />
+    <ClInclude Include="..\..\code\headers\Particle_Pool.hpp" />
+    <ClInclude Include="..\..\code\headers\Particle_Properties.hpp" />
+    <ClInclude Include="..\..\code\headers\Particle_Task.hpp" />
+    <ClInclude Include="..\..\code\headers\Physics_2D_Task.hpp" />
+    <ClInclude Include="..\..\code\headers\Physics_3D_Task.hpp" />
+    <ClInclude Include="..\..\code\headers\Polygon_2D_Shape.hpp" />
+    <ClInclude Include="..\..\code\headers\Render_Task.hpp" />
+    <ClInclude Include="..\..\code\headers\Revolute_Joint_2D_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Rigid_Body_2D_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Rigid_Body_3D_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Scene.hpp" />
+    <ClInclude Include="..\..\code\headers\Sound_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Task.hpp" />
+    <ClInclude Include="..\..\code\headers\Task_Wrapper.hpp" />
+    <ClInclude Include="..\..\code\headers\Timer.hpp" />
+    <ClInclude Include="..\..\code\headers\Transform_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Trigger_3D_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\types.hpp" />
+    <ClInclude Include="..\..\code\headers\Vehicle_3D_Component.hpp" />
+    <ClInclude Include="..\..\code\headers\Window.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\code\sources\Body_2D.cpp" />
+    <ClCompile Include="..\..\code\sources\Camera_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Collider.cpp" />
+    <ClCompile Include="..\..\code\sources\Collider_Task.cpp" />
+    <ClCompile Include="..\..\code\sources\Contact_Listener_2D.cpp" />
+    <ClCompile Include="..\..\code\sources\Contact_Listener_3D.cpp" />
+    <ClCompile Include="..\..\code\sources\Cube_Collider.cpp" />
+    <ClCompile Include="..\..\code\sources\Emitter.cpp" />
+    <ClCompile Include="..\..\code\sources\Event_Receiver.cpp" />
+    <ClCompile Include="..\..\code\sources\Generic_Constraint_3D_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Hinge_Constraint_3D_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Input_Task.cpp" />
+    <ClCompile Include="..\..\code\sources\Kernel.cpp" />
+    <ClCompile Include="..\..\code\sources\Model_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Music_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Particle_Task.cpp" />
+    <ClCompile Include="..\..\code\sources\Physics_2D_Task.cpp" />
+    <ClCompile Include="..\..\code\sources\Physics_3D_Task.cpp" />
+    <ClCompile Include="..\..\code\sources\Render_Task.cpp" />
+    <ClCompile Include="..\..\code\sources\Revolute_Joint_2D_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Rigid_Body_2D_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Rigid_Body_3D_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Scene.cpp" />
+    <ClCompile Include="..\..\code\sources\Slider_Constraint_3D_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Sound_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Transform_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Trigger_3D_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Vehicle_3D_Component.cpp" />
+    <ClCompile Include="..\..\code\sources\Window.cpp" />
+    <ClCompile Include="..\..\code\sources\winmain.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

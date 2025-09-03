@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{67aab244-6afd-4fa1-95ea-98879e6316c9}</ProjectGuid>
+    <RootNamespace>Game</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>..\..\..\Engine\code\headers;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(Platform)\$(Configuration)\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>Engine.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>..\..\..\Engine\code\headers;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(Platform)\$(Configuration)\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>Engine.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\code\headers\CameraArm_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Camera_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Camera_Controller2D.hpp" />
+    <ClInclude Include="..\..\code\headers\Cannon_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Car_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Dispenser.hpp" />
+    <ClInclude Include="..\..\code\headers\Finish_2D_Scene.hpp" />
+    <ClInclude Include="..\..\code\headers\Finish_3D_Scene.hpp" />
+    <ClInclude Include="..\..\code\headers\Finish_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Game_Input_Handler.hpp" />
+    <ClInclude Include="..\..\code\headers\Intelligent_Robot.hpp" />
+    <ClInclude Include="..\..\code\headers\Key_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Lift_Collider_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Lift_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Limits_2D.hpp" />
+    <ClInclude Include="..\..\code\headers\Number_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Plataform_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Player_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Robot_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Block_Controller.hpp" />
+    <ClInclude Include="..\..\code\headers\Tank_Controller.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\code\sources\CameraArm_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Camera_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Camera_Controller2D.cpp" />
+    <ClCompile Include="..\..\code\sources\Cannon_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Car_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Dispenser.cpp" />
+    <ClCompile Include="..\..\code\sources\Finish_2D_Scene.cpp" />
+    <ClCompile Include="..\..\code\sources\Finish_3D_Scene.cpp" />
+    <ClCompile Include="..\..\code\sources\Finish_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Game_Input_Handler.cpp" />
+    <ClCompile Include="..\..\code\sources\Intelligent_Robot.cpp" />
+    <ClCompile Include="..\..\code\sources\Key_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Lift_Collider_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Lift_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Limits_2D.cpp" />
+    <ClCompile Include="..\..\code\sources\main.cpp" />
+    <ClCompile Include="..\..\code\sources\Plataform_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Player_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Robot_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Block_Controller.cpp" />
+    <ClCompile Include="..\..\code\sources\Tank_Controller.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

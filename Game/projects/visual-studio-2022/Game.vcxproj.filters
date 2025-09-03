@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado\1">
+      <UniqueIdentifier>{fdfe1d8e-660f-4d93-a8da-aadb077da2bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\2">
+      <UniqueIdentifier>{9c32f531-172d-4199-a7f2-d2a2de94a3f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\1">
+      <UniqueIdentifier>{1dcf2319-c1f0-46c6-9e9b-7d08e1308fbc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\2">
+      <UniqueIdentifier>{f9420289-4c6f-4fc3-ac8d-46ee76e4f05d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\3">
+      <UniqueIdentifier>{3aa469d7-e53b-4bcd-9f4c-6295e2fc47fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\3">
+      <UniqueIdentifier>{fcdf10ff-a244-41bc-b559-24d3f496cb69}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\code\headers\Robot_Controller.hpp">
+      <Filter>Archivos de encabezado\1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Camera_Controller.hpp">
+      <Filter>Archivos de encabezado\1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\CameraArm_Controller.hpp">
+      <Filter>Archivos de encabezado\1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Finish_Controller.hpp">
+      <Filter>Archivos de encabezado\1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Game_Input_Handler.hpp">
+      <Filter>Archivos de encabezado\1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Intelligent_Robot.hpp">
+      <Filter>Archivos de encabezado\1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Number_Controller.hpp">
+      <Filter>Archivos de encabezado\1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Player_Controller.hpp">
+      <Filter>Archivos de encabezado\1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Camera_Controller2D.hpp">
+      <Filter>Archivos de encabezado\2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Car_Controller.hpp">
+      <Filter>Archivos de encabezado\2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Dispenser.hpp">
+      <Filter>Archivos de encabezado\2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Lift_Controller.hpp">
+      <Filter>Archivos de encabezado\2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Lift_Collider_Controller.hpp">
+      <Filter>Archivos de encabezado\2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Tank_Controller.hpp">
+      <Filter>Archivos de encabezado\3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Cannon_Controller.hpp">
+      <Filter>Archivos de encabezado\3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Plataform_Controller.hpp">
+      <Filter>Archivos de encabezado\3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Finish_2D_Scene.hpp">
+      <Filter>Archivos de encabezado\2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Limits_2D.hpp">
+      <Filter>Archivos de encabezado\2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Key_Controller.hpp">
+      <Filter>Archivos de encabezado\3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Block_Controller.hpp">
+      <Filter>Archivos de encabezado\3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\code\headers\Finish_3D_Scene.hpp">
+      <Filter>Archivos de encabezado\3</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\code\sources\Camera_Controller.cpp">
+      <Filter>Archivos de origen\1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\CameraArm_Controller.cpp">
+      <Filter>Archivos de origen\1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Finish_Controller.cpp">
+      <Filter>Archivos de origen\1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Game_Input_Handler.cpp">
+      <Filter>Archivos de origen\1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Intelligent_Robot.cpp">
+      <Filter>Archivos de origen\1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Player_Controller.cpp">
+      <Filter>Archivos de origen\1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Robot_Controller.cpp">
+      <Filter>Archivos de origen\1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Camera_Controller2D.cpp">
+      <Filter>Archivos de origen\2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\main.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Car_Controller.cpp">
+      <Filter>Archivos de origen\2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Dispenser.cpp">
+      <Filter>Archivos de origen\2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Lift_Controller.cpp">
+      <Filter>Archivos de origen\2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Lift_Collider_Controller.cpp">
+      <Filter>Archivos de origen\2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Tank_Controller.cpp">
+      <Filter>Archivos de origen\3</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Cannon_Controller.cpp">
+      <Filter>Archivos de origen\3</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Plataform_Controller.cpp">
+      <Filter>Archivos de origen\3</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Finish_2D_Scene.cpp">
+      <Filter>Archivos de origen\2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Limits_2D.cpp">
+      <Filter>Archivos de origen\2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Key_Controller.cpp">
+      <Filter>Archivos de origen\3</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Block_Controller.cpp">
+      <Filter>Archivos de origen\3</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\code\sources\Finish_3D_Scene.cpp">
+      <Filter>Archivos de origen\3</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
