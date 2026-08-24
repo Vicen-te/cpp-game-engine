@@ -1,2 +1,0 @@
-﻿Engine.lib(Model_Obj.obj) : warning LNK4099: PDB '' was not found with 'Engine.lib(Model_Obj.obj)' or at ''; linking object as if no debug info
-  Game.vcxproj -> E:\ESNE\4\Motores Gráficos y Plugins\Entregas\2.- Práctica Final\Entrega\Game\projects\visual-studio-2022\x64\Debug\Game.exe

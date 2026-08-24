@@ -1,0 +1,29 @@
+# Visual Studio / MSBuild intermediates (but NOT the Wavefront .obj models under assets/)
+*.obj
+!assets/**/*.obj
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.exp
+*.tlog
+*.tlog/
+*.log
+*.recipe
+*.lastbuildstate
+*FileListAbsolute.txt
+*CppClean.log
+.vs/
+x64/
+Debug/
+Release/
+# keep the pre-built demos (Game.exe + runtime DLLs) but nothing else under binaries/
+binaries/**
+!binaries/2024_06_22/
+!binaries/2024_06_22/Build/
+!binaries/2024_06_22/Build/Game.exe
+!binaries/2024_06_23/
+!binaries/2024_06_23/Build/
+!binaries/2024_06_23/Build/Game.exe
+!binaries/**/*.dll

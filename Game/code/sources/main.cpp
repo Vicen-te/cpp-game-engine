@@ -694,8 +694,8 @@ static void configure1_1(Scene& scene)
     camera_component->set_aspect_ratio(1.f);
 
     std::shared_ptr<Transform_Component> camera_transform_component = camera->get_component<Transform_Component>();
-    camera_transform_component->position = Vector3f(0.f, 0.f, -5.f);
-    camera_transform_component->set_rotation_degrees(Vector3f(0.f, 0.f, 0.0f));
+    camera_transform_component->position = Vector3f(0.f, 5.f, -5.f);
+    camera_transform_component->set_rotation_degrees(Vector3f(25.f, -90.f, 0.0f)); // initial arm angles (pitch, azimuth)
 
     scene.add_entity(camera);
 
@@ -713,7 +713,7 @@ static void configure1_1(Scene& scene)
 
     std::shared_ptr<CameraArm_Controller> camera_controller = camera->add_component<CameraArm_Controller>("controller");
 
-    camera_controller->set_arm_length(15.f);
+    camera_controller->set_arm_length(20.f);
     scene.get_message_dispatcher().add(*camera_controller);
 
 
