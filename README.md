@@ -16,7 +16,7 @@ The engine is organised around a **task kernel** and an **entity–component** m
 
 | Layer | Responsibility | Where |
 |---|---|---|
-| **Kernel** | Priority-ordered task scheduler (`std::priority_queue` of `Task_Wrapper`), fixed per-frame execute/finalize cycle with a frame timer | `Engine/code/headers/Kernel.hpp`, `Task.hpp` |
+| **Kernel** | Priority-ordered task scheduler (sorted `std::vector` of `Task_Wrapper`), fixed per-frame execute/finalize cycle with a frame timer | `Engine/code/headers/Kernel.hpp`, `Task.hpp` |
 | **Scene** | Owns the kernel and the entities; creates the tasks and routes components to them (physics bodies, emitters, renderables) | `Scene.hpp` |
 | **Entity / Component** | `Entity` = a named map of `std::shared_ptr<Component>`; components are added by type and picked up by the matching task. Parent/child transforms | `Entity.hpp`, `Component.hpp`, `Transform_Component.hpp` |
 | **Tasks** | `Input_Task`, `Control_Task`, `Physics_2D_Task`, `Physics_3D_Task`, `Collider_Task`, `Particle_Task`, `Render_Task` | `*_Task.hpp` |
@@ -56,6 +56,17 @@ Windows / Visual Studio 2022 (C++20). All third-party libraries are vendored und
    loaded relative to it (`../../../assets`, `../../../audio`).
 
 Pre-built demos are kept under `binaries/` (2D contraption: `2024_06_22`, 3D tank: `2024_06_23`).
+
+## Tests
+
+`Engine/tests` checks the kernel's task order. It needs CMake and a C++20 compiler, but no window, GPU or
+third-party library:
+
+```
+cmake -S Engine/tests -B build/tests
+cmake --build build/tests --config Debug
+ctest --test-dir build/tests -C Debug --output-on-failure
+```
 
 ## Credits
 

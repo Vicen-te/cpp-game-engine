@@ -165,13 +165,13 @@ namespace Engine
 
 		const std::vector<std::shared_ptr<Component>> get_components() const
 		{
-			std::vector<std::shared_ptr<Component>> components;
+			std::vector<std::shared_ptr<Component>> all_components;
 			for (auto& component : components)
 			{
-				components.push_back(component);
+				all_components.push_back(component.second);
 			}
 
-			return components;
+			return all_components;
 		}
 
 		// Not tested
@@ -186,16 +186,9 @@ namespace Engine
 		template<typename T>
 		std::shared_ptr<T> get_component_by_id(const std::string& id)
 		{
-			std::map <std::string, std::shared_ptr<Component>>::iterator item;
-
-			do
-			{
-				item = components.find(id);
-				auto cast_component = std::dynamic_pointer_cast<T>(*item);
-				if (cast_component != nullptr) return cast_component;
-			} while (item != components.end());
-
-			return nullptr;
+			auto item = components.find(id);
+			if (item == components.end()) return nullptr;
+			return std::dynamic_pointer_cast<T>(item->second); //< nullptr if it is another type
 		}
 
 		Component* get_component_by_id(const std::string& id)

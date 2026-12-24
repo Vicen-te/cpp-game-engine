@@ -87,7 +87,7 @@ namespace Engine
 			int size = (int)given_chain_shape->points.size();
 
 			b2ChainShape chain_shape;
-			b2Vec2* chain_vertices = new b2Vec2[size];
+			std::vector<b2Vec2> chain_vertices(size); //< CreateLoop copies them
 
 			Vector2f given_center_shape = given_chain_shape->center;
 
@@ -95,7 +95,7 @@ namespace Engine
 			{
 				chain_vertices[i] = b2Vec2(given_chain_shape->points[i].x + given_center_shape.x, given_chain_shape->points[i].y + given_center_shape.y);
 			}
-			chain_shape.CreateLoop(chain_vertices, size);
+			chain_shape.CreateLoop(chain_vertices.data(), size);
 
 			shape_def.shape = &chain_shape;
 			return body->get()->CreateFixture(&shape_def);

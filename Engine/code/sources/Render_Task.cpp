@@ -48,7 +48,7 @@ namespace Engine
 
 			auto light = std::make_shared< glt::Light >();
 			std::string name = "Light" + std::to_string(light_components.size());
-			renderer->add("Light" + light_components.size(), light);
+			renderer->add(name, light);
 
 			light_component->model = light;
 			light_components[name] = light_component;
